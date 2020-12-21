@@ -10,7 +10,7 @@ In general there are **5** folders within the project:
 Each folder holds a piece of this project. On the side bar you can find deeper information about each folder
 
 
-**@Authors of the game are Saeed Esawi and Ohad Maday.** 
+**`@Authors of the game are Saeed Esawi and Ohad Maday.`** 
 
 ## Our Idea of the algorithm - A simple and effective solution:
 
