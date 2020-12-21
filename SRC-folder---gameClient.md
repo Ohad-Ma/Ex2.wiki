@@ -89,7 +89,122 @@ and also implements the given dw_graph_algorithms api.
      * Note if no such path --> returns null;
 
 - other two private functions and an inner class ( each has an explanation)
-FOR MORE INFO CHECK THE JAVADOC
+`For deeper look just open the JAVADOC which located in the docs folder`
+
+
+For example if I would want to make a new graph_algo object I'll simply write:
+
+`dw_graph_algorithms graph = new DWGraph_Algo()`
+
+Now let's check for manipulations I can do on graph object:
+
+![graph algo](https://imgur.com/cd7QVrt.png)
+
+An example for the usage of init method which would take a directed weighted graph and let us manipulate it with algorithms :
+
+1. `dw_graph_algorithms graph = new DWGraph_Algo();`
+
+2. `directed_weighted_graph g = new DWGraph_DS();`
+
+3. `graph.init(g);`
+
+
+
+### DWGraph_DS:
+
+This class represents a directional weighted graph which is implemented by given directed_weighted_graph api.
+In addition, this class contains functions that aid us building a directed weighted graph
+ * such as:
+   - connect : connect a vertex with another (one sided cause of directed graph)
+   - addNode : add a vertex to a graph
+   - getV : returns a collection of all vertices
+   - getE : returns a list of each node's connected vertices
+   - removeNode : removes a node
+   - removeEdge : detach an Edge from a graph
+   and other setters/getters.
+
+Finally, This class is also built on 4 maps mostly due to ease of access of data and efficiency (time complexity of O(1)) which suits the requested time complexities, hashsets and Entry that works like Pair.
+
+**It IS the data structure the directed weighted graph based on**
+
+An example of DWGraph_DS object making:
+
+`directed_weighted_graph graph = new DWGraph_DS()`
+
+now let's check what this object has to offer:
+
+![algo](https://imgur.com/A7wBLZ9.png)
+
+let's try to add a new NodeData:
+
+`graph.add(new NodeData(key))` where key is the vertex id
+
+ 
+### EdgeData
+
+This class represents an Edge object on a directed weighted graph which implemented by given edge_data api.
+
+This class contains functions that help us define an Edge on a weighted directed graph such as: 
+* setWeight,setTag and many getters/setters.
+
+If I want to make a new EdgeData object I will simply write:
+
+`edge_data edge = new EdgeData(src,dest,weight,info,tag)`
+
+**Where src is the source vertex, dest is the destination vertex, weight is the weight of the edge, info is an info of the edge and tag**
+
+### NodeData
+This class represent a Vertex object on a graph which
+ * implemented by given node_data api.
+ * Contains functions that define a vertex on a directed weighted graph such as: setLocation and setWeight (which isn't used)
+
+If I want to make a NodeData I'll simply write:
+
+`node_data node = new NodeData()`
+
+you have an option if you want to give the node a key, inside the `new NodeData(key)` or set the NodeData a key.
+
+Let's check what this object has to offer:
+
+![data](https://imgur.com/MGJBzXN.png)
+
+
+
+### Ex2
+
+This class is the most heavy part of the game (the core) and represents how the game will behave and,where will be the next location we will go to using methods:
+
+* run()
+* moveAgants(game_service game, directed_weighted_graph gg)
+* init(game_service game)
+* nextNode(directed_weighted_graph g, int src, game_service game)
+* Further explanation is in the java doc and in the front wiki page
+
+### GeoLocation
+A class that represents a location/position `<x,y,z>` on a graph implemented by the given geo_location api.
+ * Contains a distance function.
+
+If we want to make a GeoLocation object we will write:
+
+`geo_location location = new GeoLocation(x,y,z)` **where x,y,z are the coordination on the graph**
+
+### MyFrame
+This class represents a very simple GUI class to present a game on a graph. 
+Contains an inner class which is in charge of the login panel (where you put info to enter the game)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
