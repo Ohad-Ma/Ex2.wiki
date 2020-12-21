@@ -1,4 +1,4 @@
-# Dijkstra algorithm - The Shortest Path
+# Dijkstra algorithm - The Shortest Path, and the core of the game
 
 Since this is a directed weighted graph - most of our game (the way it behaves) is based on Dijkstra's algorithm.
 
